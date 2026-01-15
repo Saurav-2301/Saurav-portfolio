@@ -37,8 +37,8 @@ export const AboutSection = () => {
 
   const techStack = [
     { category: "Frontend", items: ["HTML", "CSS", "Tailwind css", "Javascript", "React.js"] },
-    { category: "Backend", items: ["Node.js", "Express.js", "Python"] },
-    { category: "Cloud", items: ["Vercel", "MongoDB"] }
+    { category: "Backend", items: ["Node.js", "Express.js"] },
+    { category: "Databases", items: ["MongoDB", "MySQL"] }
   ];
 
   const features = [ "Frontend Developer", "Full-stack expertise", "Clean, maintainable code", "Performance optimization", "Agile methodology", "Timely delivery"];
